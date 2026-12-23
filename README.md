@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm SavannahHusky
 
-<!--
-**SavannahHusky/SavannahHusky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · R
 
-Here are some ideas to get you started:
+**Daily drivers:** `OCaml` · `Python & Django` · `Rust & WebAssembly` · `Python` · `Julia` · `JavaScript & React` · `Kotlin & Android`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Enjoys basketball and film photography
+- Trying to keep the plants alive
+
+### What I'm up to
+
+- 📚 Learning C# and Haskell
+- 🧪 Exploring web performance
+- 🔨 Building a notes app
+
+### About me
+
+- 🌱 Learning Arabic and Turkish
+- 📍 Based in Dubai UAE
+
+_Thanks for reading — feel free to look around._
